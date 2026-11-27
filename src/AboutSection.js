@@ -12,8 +12,8 @@ export default function AboutSection() {
     window.speechSynthesis.cancel();
 
     const script = `Namaste, I'm Jaydeep Nalawade. I am from the Kolhapur District of Maharashtra. 
-    I completed my Bachelor of Engineering in 2023. Currently, I am a Java Backend Developer 
-    at Tata Consultancy Services with 2.4 years of experience. 
+    I completed my Bachelor of Engineering in 2023. Currently, I am a Backend Developer 
+    at Mouser with 3.5 years of experience. 
     I specialize in optimizing backend services using Java 8 and Spring Boot. 
     I have delivered high-impact work for AIG and Pfizer, 
     implementing Redis caching and unit testing using Junit and Mockito.`;
